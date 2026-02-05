@@ -1,7 +1,7 @@
 android_app_import {
-    name: "ViPER4AndroidFX",
+    name: "Nekogram",
     owner: "ViperFX",
-    apk: "system-ext/app/Nekogram/Nekogram.apk",
+    apk: "system/app/Nekogram/Nekogram.apk",
     preprocessed: true,
     presigned: true,
     dex_preopt: {
